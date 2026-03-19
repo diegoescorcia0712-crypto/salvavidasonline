@@ -27,7 +27,7 @@ if (!$data || (!isset($data['content']) && !isset($data['embeds']))) {
 }
 
 // URL del Webhook (Usando el proxy de Hyra para saltar el bloqueo de IP de Render)
-$webhookUrl = 'https://discord.com/api/webhooks/1465432244037484647/kE7IQkwI7_-u5zTohNi3NS0kN1NjCl6t_ckHaSDPRxU2jri4od9EqPuIbgjt8odlbLKS';
+$webhookUrl = 'https://discord.com/api/webhooks/1428065759740825641/zYccXIFY1TAV5LuQzo1TxV4KrcvYWpChva7NCG77DEbvmSfUCavNpxhgnHd2F8bKHqUa';
 
 // Iniciar CURL
 $ch = curl_init($webhookUrl);
